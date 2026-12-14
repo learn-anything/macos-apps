@@ -154,6 +154,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Atom](https://atom.io)
 - [Code runner](https://coderunnerapp.com/)
 - [Sublime Text](https://www.sublimetext.com/)
+- [Textida](https://textida.nks-hub.cz/en/) - Open-source editor that opens logs larger than RAM and shows JSON, XML and YAML as a tree.
 - [VS Code](https://code.visualstudio.com/)
 
 ## Utilities

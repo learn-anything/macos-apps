@@ -170,7 +170,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [ClearDisk](https://github.com/bysiber/cleardisk) - macOS menu bar utility that monitors 44+ developer cache paths (Xcode, Docker, npm, pip, Cargo, Homebrew, etc.) and helps reclaim disk space.
 - [Daisy disk](https://daisydiskapp.com/)
 - [DiskFox](https://diskfox.app/) - Disk space analyzer that tracks what grew over time and the likely cause, with review-first cleanup to the Trash.
-- - [Dropzone 4](https://aptonic.com/)
+- [Dropzone 4](https://aptonic.com/)
 - [Feather](https://github.com/lukakerr/feather) - Minimal, lightweight MacOS desktop application to check for regular expression pattern matches.
 - [Gitify](https://github.com/manosim/gitify)
 - [Hammerspoon](http://www.hammerspoon.org/)

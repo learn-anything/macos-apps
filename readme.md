@@ -119,6 +119,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Spotify](https://www.spotify.com/)
 - [Tine Player](http://www.catnapgames.com/tiny-player-for-mac/)
 - [LyricsX](https://github.com/ddddxxx/LyricsX) - Ultimate lyrics app for macOS.
+- [LofiHood](https://lofihood.com/?utm_source=gendotnew-macos-apps&utm_medium=listing&utm_campaign=lofihood-directories) - Menu bar lofi player: click things in an illustrated room to add rain, vinyl or wind, with focus timers.
 
 ## Productivity
 

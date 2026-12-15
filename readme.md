@@ -164,6 +164,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Bitbar](https://github.com/matryer/bitbar)
 - [Brew](https://brew.sh)
 - [Chronosync](https://www.econtechnologies.com/chronosync/overview.html)
+- [CafeSignal](https://cafesignal.com/?utm_source=github-gendotnew-macos-apps&utm_medium=listing&utm_campaign=cafesignal-directories) - Free menu bar app that checks café and guest Wi-Fi really works and helps with the sign-in page.
 - [Capty](https://capty.app/) - Lightning-fast screen recordings with a native macOS experience.
 - [CleanShot X](https://cleanshot.com/) - Ultimate screen recording app.
 - [Clean my mac 3](https://macpaw.com/cleanmymac)

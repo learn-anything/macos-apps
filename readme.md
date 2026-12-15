@@ -104,6 +104,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Flume](https://flumeapp.com/)
 - [GIF Brewery](http://gifbrewery.com/) - Create/edit GIFs.
+- [Image Tool+](https://d1v1b.com/en/products/image-tool) - Batch-convert HEIC, PNG, JPG and GIF images to WebP, AVIF and JPEG XL, with resizing, watermarking, background removal and renaming, all locally.
 - [Pixave](http://www.littlehj.com/) - Image organizer.
 - [Wallcat](https://beta.wall.cat/) - New wallpaper everyday.
 

@@ -44,6 +44,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Telegram](https://telegram.org/)
 - [Textual](https://www.codeux.com/textual/)
 - [Tweetbot](https://tapbots.com/tweetbot/mac/)
+- [Zora](https://zoramail.app)
 
 ## Crypto
 

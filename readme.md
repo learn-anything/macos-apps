@@ -171,6 +171,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Daisy disk](https://daisydiskapp.com/)
 - [Dropzone 4](https://aptonic.com/)
 - [Feather](https://github.com/lukakerr/feather) - Minimal, lightweight MacOS desktop application to check for regular expression pattern matches.
+- [ForceLookupAI](https://github.com/OptiGTO/ForceLookupAI) - Native Swift menu bar utility that turns Force Click into a context-aware AI lookup popover backed by any local AI CLI (Claude Code, Codex, Ollama, Gemini CLI, OpenCode, or custom scripts), with local LaTeX math rendering and optional Vision OCR.
 - [Gitify](https://github.com/manosim/gitify)
 - [Hammerspoon](http://www.hammerspoon.org/)
 - [Hummingbird](https://hummingbirdapp.site) - Easily move and resize windows without mouse clicks, from anywhere within a window.

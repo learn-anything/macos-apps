@@ -126,7 +126,9 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Air Pasteboard](https://apps.apple.com/us/app/air-pasteboard/id1327733671?mt=12) - Quick pasteboard and file sharing.
 - [BetterTouchTool](https://www.boastr.net/)
 - [Fantastical](https://flexibits.com/fantastical)
+- [Clivra](https://clivra.app/) - Private visual clipboard history with screenshot OCR, collections and Quick Paste.
 - [Keyboard Maestro](https://www.keyboardmaestro.com/main/) - Automation engine.
+- [NotchBuddy](https://notchbuddy.app/) - Desk pet and everyday tools in the MacBook notch, with a Pomodoro timer, clipboard history, file shelf and sales alerts.
 - [Merlin Project](https://www.projectwizards.net/en/merlin-project) – Project Management on macOS & iOS.
 - [MindNode](https://mindnode.com/) - Create interactive mind maps.
 - [Next meeting](https://itunes.apple.com/us/app/next-meeting-quickly-see-it-in-your-menu-bar/id1017470484?mt=12)

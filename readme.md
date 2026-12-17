@@ -185,6 +185,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [MonthlyCal](https://itunes.apple.com/us/app/monthlycal-colorful-monthly/id935250717?mt=12) - Notification Center Calendar
 - [Name mangler](https://manytricks.com/namemangler/)
 - [Pacifist](http://www.charlessoft.com/) - Opens Mac OS X .pkg package files, .dmg disk images, and .zip, .tar, .tar.gz, .tar.bz2, and .xar archives and allows you to extract individual files and folders out of them.
+- [Pane](https://rounded.works/) - Native, Arc-inspired Chromium browser for macOS where every profile is an isolated identity with its own session, proxy, and extensions encrypted on disk, [source on GitHub](https://github.com/rounded-corners/pane).
 - [Popclip](https://pilotmoon.com/popclip/)
 - [Spotifree](http://spotifree.gordinskiy.com/)
 - [Swish](https://highlyopinionated.co/swish/) - A gesture layer and window manager for the trackpad power user.

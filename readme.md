@@ -234,6 +234,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Awesome macOS open source applications 2](https://github.com/jeffreyjackson/mac-apps)
 - [Awesome macOS](https://github.com/iCHAIT/awesome-macOS)
 - [My macOS](https://github.com/nikitavoloboev/my-mac-os) - Curated list of tools & apps.
+- [Awesome Windows to Mac](https://github.com/open-lists/awesome-windows-to-mac) - Tools that bring Windows habits to macOS for people who switched from a PC.
 
 [![CC4](https://img.shields.io/badge/license-CC4-0a0a0a.svg?style=flat&colorA=0a0a0a)](https://creativecommons.org/licenses/by/4.0/)
 [![Lists](https://img.shields.io/badge/-more%20lists-0a0a0a.svg?style=flat&colorA=0a0a0a)](https://github.com/learn-anything/curated-lists)

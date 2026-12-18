@@ -126,6 +126,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Air Pasteboard](https://apps.apple.com/us/app/air-pasteboard/id1327733671?mt=12) - Quick pasteboard and file sharing.
 - [BetterTouchTool](https://www.boastr.net/)
 - [Fantastical](https://flexibits.com/fantastical)
+- [HourSlate](https://clydetools.com/hourslate/) - Offline menu bar time tracker, Harvest CSV importer, and PDF invoice maker for solo freelancers.
 - [Keyboard Maestro](https://www.keyboardmaestro.com/main/) - Automation engine.
 - [Merlin Project](https://www.projectwizards.net/en/merlin-project) – Project Management on macOS & iOS.
 - [MindNode](https://mindnode.com/) - Create interactive mind maps.
@@ -168,6 +169,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [CleanShot X](https://cleanshot.com/) - Ultimate screen recording app.
 - [Clean my mac 3](https://macpaw.com/cleanmymac)
 - [ClearDisk](https://github.com/bysiber/cleardisk) - macOS menu bar utility that monitors 44+ developer cache paths (Xcode, Docker, npm, pip, Cargo, Homebrew, etc.) and helps reclaim disk space.
+- [Curtain](https://clydetools.com/) - Native privacy blackout and click-blocking shield for screen sharing and AI screen agents without Screen Recording permission.
 - [Daisy disk](https://daisydiskapp.com/)
 - [Dropzone 4](https://aptonic.com/)
 - [Feather](https://github.com/lukakerr/feather) - Minimal, lightweight MacOS desktop application to check for regular expression pattern matches.
@@ -187,6 +189,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Pacifist](http://www.charlessoft.com/) - Opens Mac OS X .pkg package files, .dmg disk images, and .zip, .tar, .tar.gz, .tar.bz2, and .xar archives and allows you to extract individual files and folders out of them.
 - [Popclip](https://pilotmoon.com/popclip/)
 - [Spotifree](http://spotifree.gordinskiy.com/)
+- [StubSheet](https://clydetools.com/stubsheet/) - Offline Apple Vision receipt OCR review tool that exports formula-safe Schedule C CSVs and renamed ZIP archives.
 - [Swish](https://highlyopinionated.co/swish/) - A gesture layer and window manager for the trackpad power user.
 - [Typinator](http://www.ergonis.com/products/typinator/) - Text expansions.
 - [Unclutter](https://unclutterapp.com/)
@@ -195,6 +198,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Video
 
+- [CapMB](https://clydetools.com/capmb/) - Offline VideoToolbox video compressor that hits exact decimal MB limits for Discord, WhatsApp, or email.
 - [IINA](https://github.com/lhc70000/iina)
 - [MPV](https://mpv.io/)
 - [ScreenFlow](https://www.telestream.net/screenflow/overview.htm)

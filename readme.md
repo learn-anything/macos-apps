@@ -70,6 +70,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Sketch](https://www.sketchapp.com/)
 - [Svgsus](http://www.svgs.us/) - Organize, clean and transform your SVGs.
 - [Type Case](https://itunes.apple.com/us/app/type-case/id994524929?mt=12) - Preview fonts installed on your mac.
+- [Kite (kite.new)](https://kite.new) - Agent-first design tool where humans and AI agents edit the same HTML/CSS canvas; hosted MCP server.
 
 ## Dev tools
 

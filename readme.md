@@ -102,6 +102,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Images
 
+- [BabaPic](https://www.babapic.cc/) - Batch image compressor and converter for Mac with local processing, folder watching, and presets.
 - [Flume](https://flumeapp.com/)
 - [GIF Brewery](http://gifbrewery.com/) - Create/edit GIFs.
 - [Pixave](http://www.littlehj.com/) - Image organizer.

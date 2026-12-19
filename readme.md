@@ -137,6 +137,8 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Taskade](https://taskade.com/) - Simple and sharable task lists, notes and outlines.
 - [Up Next](http://ellen.li/up-next/) - See your day at a glance. Integrated with Google Meet so you can join meetings with ⌘J.
 
+- [Skyrocket](https://skyrocket-downloads.pages.dev/) - Floating window for stock prices, intraday charts, and target-price alerts. Apple silicon, macOS 26 or later. Not notarized.
+
 ## Read
 
 - [iBooks](https://www.apple.com/lae/ibooks/)

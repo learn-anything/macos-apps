@@ -139,6 +139,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Read
 
+- [Aloud](https://aloudapp.app) - Native Mac menu bar app that reads PDFs, web pages and selected text aloud and highlights each sentence.
 - [iBooks](https://www.apple.com/lae/ibooks/)
 - [MacMD Viewer](https://macmdviewer.com) - Native macOS Markdown viewer with Mermaid diagram support, QuickLook extension, and syntax highlighting.
 - [PDF Expert](https://pdfexpert.com/)

@@ -61,6 +61,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Affinity Designer](https://affinity.serif.com/designer/) - Vector-based design tool.
 - [Affinity Photo](https://affinity.serif.com/photo/) - Raster-based design tool.
+- [DrawMini](https://drawmini.com) - Free browser drawing app with the Windows 11 Paint layout, no account, local autosave and PNG export.
 - [Framer X](https://framer.com/) - Interactive design tool.
 - [Iconizer](http://raphaelhanneken.github.io/iconizer/) - Create Xcode asset catalogs on the fly.
 - [Image2icon](http://www.img2icnsapp.com/) - Create and personalize icons from your pictures.

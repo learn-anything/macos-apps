@@ -122,6 +122,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Productivity
 
+- [Afterword](https://getafterword.me/) - Bot-free Mac meeting notes and transcription that run 100% locally on Apple Silicon and save plain Markdown files.
 - [2Do](https://www.2doapp.com/) - Powerful & flexible GTD task manager.
 - [Air Pasteboard](https://apps.apple.com/us/app/air-pasteboard/id1327733671?mt=12) - Quick pasteboard and file sharing.
 - [BetterTouchTool](https://www.boastr.net/)

@@ -102,6 +102,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Images
 
+- [DrawMini](https://drawmini.com) - Free Paint 11 style drawing app that runs in the browser on Mac, no account needed.
 - [Flume](https://flumeapp.com/)
 - [GIF Brewery](http://gifbrewery.com/) - Create/edit GIFs.
 - [Pixave](http://www.littlehj.com/) - Image organizer.

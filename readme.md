@@ -127,7 +127,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [BetterTouchTool](https://www.boastr.net/)
 - [Fantastical](https://flexibits.com/fantastical)
 - [Keyboard Maestro](https://www.keyboardmaestro.com/main/) - Automation engine.
-- [Lansy Desk](https://lansy.ai/desk) - Record calls on macOS without a bot joining and get AI notes with decisions, task owners, and deadlines.
+- [Lansy Notetaker](https://lansy.ai/desk) - Record calls on macOS without a bot joining and get AI notes with decisions, task owners, and deadlines.
 - [Merlin Project](https://www.projectwizards.net/en/merlin-project) – Project Management on macOS & iOS.
 - [MindNode](https://mindnode.com/) - Create interactive mind maps.
 - [Next meeting](https://itunes.apple.com/us/app/next-meeting-quickly-see-it-in-your-menu-bar/id1017470484?mt=12)

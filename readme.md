@@ -160,6 +160,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Alfred](https://www.alfredapp.com/) - Customizable launcher with [many powerful workflows](https://github.com/learn-anything/alfred-workflows#amazing-alfred-workflows-).
 - [Bartender](https://www.macbartender.com/) - Organize menu bar apps.
+- [Beamstream](https://github.com/getbeamstream/beamstream) - Open source keyboard launcher with clipboard history, snippets, window layouts and script extensions.
 - [Bearded spice](https://github.com/beardedspice/beardedspice)
 - [Bitbar](https://github.com/matryer/bitbar)
 - [Brew](https://brew.sh)

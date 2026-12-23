@@ -29,6 +29,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Ardour](https://ardour.org) - Record, edit, and mix audio in a production-level environment.
 - [Audio Hijack](https://rogueamoeba.com/audiohijack/) - Record any application's audio, including VoIP calls from Skype, web streams from Safari, and much more.
+- [Chroma Audio](https://haidood.github.io/chroma-release/) - Suite of 12 Universal macOS (Apple Silicon + Intel) AUv2 and 11 VST3 audio plugins with ChromaWidener free forever, offline license keys, and zero iLok.
 - [OpenQuack](https://github.com/larryxiao/openquack) - Privacy-first local voice dictation menu bar app powered by WhisperKit.
 
 ## Code

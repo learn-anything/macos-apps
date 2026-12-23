@@ -174,6 +174,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Gitify](https://github.com/manosim/gitify)
 - [Hammerspoon](http://www.hammerspoon.org/)
 - [Hummingbird](https://hummingbirdapp.site) - Easily move and resize windows without mouse clicks, from anywhere within a window.
+- [Helmlet](https://helmlet.app/en/) - Menu bar app that keeps a MacBook running with the lid closed and stops when it gets too hot. Paid, one-time purchase.
 - [HexFriend](https://github.com/ridiculousfish/HexFiend/) - Fast and clever open source hex editor.
 - [IStat menus](https://bjango.com/mac/istatmenus/)
 - [Kap](https://getkap.co/)

@@ -139,6 +139,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Read
 
+- [Book Conqueror](https://bookconqueror.com) - Native PDF reader for whole books, with highlight export to Markdown, Obsidian, Logseq and Readwise.
 - [iBooks](https://www.apple.com/lae/ibooks/)
 - [MacMD Viewer](https://macmdviewer.com) - Native macOS Markdown viewer with Mermaid diagram support, QuickLook extension, and syntax highlighting.
 - [PDF Expert](https://pdfexpert.com/)

@@ -105,6 +105,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Flume](https://flumeapp.com/)
 - [GIF Brewery](http://gifbrewery.com/) - Create/edit GIFs.
 - [Pixave](http://www.littlehj.com/) - Image organizer.
+- [Spark](https://sparkformac.com) - Native macOS visual library with on-device search, colour search, and sync for Pinterest boards, X bookmarks and Instagram saves.
 - [Wallcat](https://beta.wall.cat/) - New wallpaper everyday.
 
 ## Learn

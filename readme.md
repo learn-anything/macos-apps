@@ -153,6 +153,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Atom](https://atom.io)
 - [Code runner](https://coderunnerapp.com/)
+- [Markdific](https://markdific.com) - Markdown viewer and editor with visual editing, split view, Quick Look previews, and PDF, Word and HTML export.
 - [Sublime Text](https://www.sublimetext.com/)
 - [VS Code](https://code.visualstudio.com/)
 

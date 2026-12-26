@@ -199,6 +199,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [MPV](https://mpv.io/)
 - [ScreenFlow](https://www.telestream.net/screenflow/overview.htm)
 - [Claquette](https://www.peakstep.com/claquette/) - Easy-to-use video utility.
+- [StreamBridge for Plex](https://streambridgeforplex.com/) - Native macOS app that brings Stremio catalogs, your Plex Watchlist, and your Letterboxd watchlist into Plex as collections that keep themselves current, with synced dual-language subtitles, debrid streaming (no Zurg, rclone, or Docker), and an iPhone remote companion. Free version with no time limit; optional $39 one-time Pro.
 
 ## Write
 

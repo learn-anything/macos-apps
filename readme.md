@@ -39,6 +39,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Communication
 
 - [Airmail](http://airmailapp.com/)
+- [Alook](https://alook.ai) - Open-source team and community chat workspace for macOS ($0/seat) with optional local Claude Code, Codex, and OpenCode agent collaboration.
 - [Gitter](https://gitter.im/apps)
 - [Slack](https://slack.com/)
 - [Telegram](https://telegram.org/)

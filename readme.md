@@ -102,6 +102,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Images
 
+- [Arbor](https://arborcurator.com/) - Names and files photos and screenshots using rules you set.
 - [Flume](https://flumeapp.com/)
 - [GIF Brewery](http://gifbrewery.com/) - Create/edit GIFs.
 - [Pixave](http://www.littlehj.com/) - Image organizer.
